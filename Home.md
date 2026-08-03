@@ -23,13 +23,12 @@
 ## 🔗 快速导航
 
 - [安装指南](https://github.com/kskongbai/Blank-DG-LAB/wiki/Installation)
-- [连接设备](/Connection)
-- [伤害反馈详解](/Feedback-Types)
-- [Create 集成](/Create-Integration)
-- [HUD 定制](/HUD-Customization)
-- [配置选项](/Configuration)
-- [常见问题](/FAQ)
-- [更新日志](/Changelog)
+- [连接设备](https://github.com/kskongbai/Blank-DG-LAB/wiki/Connection)
+- [伤害反馈详解](https://github.com/kskongbai/Blank-DG-LAB/wiki/Feedback-Types)
+- [Create 集成](https://github.com/kskongbai/Blank-DG-LAB/wiki/Create-Integration)
+- [HUD 定制](https://github.com/kskongbai/Blank-DG-LAB/wiki/HUD-Customization)
+- [配置选项](https://github.com/kskongbai/Blank-DG-LAB/wiki/Configuration)
+- [常见问题](https://github.com/kskongbai/Blank-DG-LAB/wiki/FAQ)
 
 ---
 
