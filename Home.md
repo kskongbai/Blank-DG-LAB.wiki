@@ -22,7 +22,7 @@
 
 ## 🔗 快速导航
 
-- [安装指南](/Installation)
+- [安装指南](https://github.com/kskongbai/Blank-DG-LAB/wiki/Installation)
 - [连接设备](/Connection)
 - [伤害反馈详解](/Feedback-Types)
 - [Create 集成](/Create-Integration)
